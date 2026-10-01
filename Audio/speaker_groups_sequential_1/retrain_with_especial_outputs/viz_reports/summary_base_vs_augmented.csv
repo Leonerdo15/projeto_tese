@@ -1,0 +1,3 @@
+run,acc,auc,f1_vitima
+augmented_with_especial,0.860759,0.924931,0.842857
+baseline_base_only,0.848101,0.892688,0.828571

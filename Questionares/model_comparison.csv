@@ -1,0 +1,7 @@
+Algorithm,Precision,F1,Accuracy
+Linear Regression (No SMOTE),0.93,0.92,0.91
+Linear Regression (With SMOTE),0.93,0.92,0.91
+Decision Tree (No SMOTE),1.0,1.0,1.0
+Decision Tree (With SMOTE),0.97,0.97,0.97
+Random Forest (No SMOTE),0.97,0.97,0.97
+Random Forest (With SMOTE),0.97,0.97,0.97

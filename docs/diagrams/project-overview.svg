@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" role="img" aria-labelledby="title description">
+<title id="title">Project overview</title>
+<desc id="description">Three independent dissertation research tracks: questionnaire analysis, audio and transcript experiments, and an unfinished testimony text track. No cross-modal fusion is implemented.</desc>
+<rect width="1600" height="1080" fill="#F6F8F8"/>
+<rect x="65" y="55" width="9" height="52" rx="4" fill="#007E87" stroke="#007E87" stroke-width="1.5"/>
+<text x="95.00" y="103" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="46" font-weight="600">Project overview</text>
+<text x="65.00" y="151" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="400">A notebook-based dissertation project with three parallel research tracks.</text>
+<polyline points="65,187 1535,187" fill="none" stroke="#DCE5E8" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="65" y="235" width="470" height="645" rx="18" fill="#FFFFFF" stroke="#DCE5E8" stroke-width="1.5"/>
+<rect x="88" y="258" width="70" height="6" rx="3" fill="#007E87" stroke="#007E87" stroke-width="1.5"/>
+<text x="88.00" y="309" fill="#007E87" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="600">Questionares/</text>
+<text x="88.00" y="363" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="30" font-weight="600">Questionnaire analysis</text>
+<rect x="88" y="430" width="424" height="102" rx="12" fill="#ECF6F5" stroke="#ECF6F5" stroke-width="1.5"/>
+<text x="105.00" y="462" fill="#007E87" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="600">INPUT</text>
+<text x="105.00" y="495" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="23" font-weight="600">CSV questionnaire datasets</text>
+<polyline points="300,534 300,552" fill="none" stroke="#007E87" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="300.00,552.00 295.00,541.00 305.00,541.00" fill="#007E87"/>
+<rect x="88" y="556" width="424" height="102" rx="12" fill="#ECF6F5" stroke="#ECF6F5" stroke-width="1.5"/>
+<text x="105.00" y="588" fill="#007E87" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="600">PREPARATION</text>
+<text x="105.00" y="621" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="23" font-weight="600">Cleaning &amp; feature recoding</text>
+<polyline points="300,660 300,678" fill="none" stroke="#007E87" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="300.00,678.00 295.00,667.00 305.00,667.00" fill="#007E87"/>
+<rect x="88" y="682" width="424" height="102" rx="12" fill="#ECF6F5" stroke="#ECF6F5" stroke-width="1.5"/>
+<text x="105.00" y="714" fill="#007E87" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="600">EXPERIMENTS</text>
+<text x="105.00" y="747" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="23" font-weight="600">Clustering &amp; classifier comparison</text>
+<text x="88.00" y="854" fill="#007E87" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="600">Implemented exploratory analysis</text>
+<rect x="565" y="235" width="470" height="645" rx="18" fill="#FFFFFF" stroke="#DCE5E8" stroke-width="1.5"/>
+<rect x="588" y="258" width="70" height="6" rx="3" fill="#17334A" stroke="#17334A" stroke-width="1.5"/>
+<text x="588.00" y="309" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="600">Audio/</text>
+<text x="588.00" y="363" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="30" font-weight="600">Audio &amp; transcript analysis</text>
+<rect x="588" y="430" width="424" height="102" rx="12" fill="#EDF1F5" stroke="#EDF1F5" stroke-width="1.5"/>
+<text x="605.00" y="462" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="600">INPUT</text>
+<text x="605.00" y="495" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="23" font-weight="600">Recordings &amp; speaker clips</text>
+<polyline points="800,534 800,552" fill="none" stroke="#17334A" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="800.00,552.00 795.00,541.00 805.00,541.00" fill="#17334A"/>
+<rect x="588" y="556" width="424" height="102" rx="12" fill="#EDF1F5" stroke="#EDF1F5" stroke-width="1.5"/>
+<text x="605.00" y="588" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="600">PREPARATION</text>
+<text x="605.00" y="621" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="23" font-weight="600">Diarization, labels &amp; transcripts</text>
+<polyline points="800,660 800,678" fill="none" stroke="#17334A" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="800.00,678.00 795.00,667.00 805.00,667.00" fill="#17334A"/>
+<rect x="588" y="682" width="424" height="102" rx="12" fill="#EDF1F5" stroke="#EDF1F5" stroke-width="1.5"/>
+<text x="605.00" y="714" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="600">EXPERIMENTS</text>
+<text x="605.00" y="747" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="23" font-weight="600">Word2Vec + BiLSTM text</text>
+<text x="605.00" y="776" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="23" font-weight="600">classification</text>
+<text x="588.00" y="854" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="600">Manual prerequisites remain</text>
+<rect x="1065" y="235" width="470" height="645" rx="18" fill="#FFFFFF" stroke="#DCE5E8" stroke-width="1.5"/>
+<rect x="1088" y="258" width="70" height="6" rx="3" fill="#B97814" stroke="#B97814" stroke-width="1.5"/>
+<text x="1088.00" y="309" fill="#B97814" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="600">text/</text>
+<text x="1088.00" y="363" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="30" font-weight="600">Testimony text track</text>
+<rect x="1088" y="430" width="424" height="102" rx="12" fill="#FBF3E4" stroke="#FBF3E4" stroke-width="1.5"/>
+<text x="1105.00" y="462" fill="#B97814" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="600">INTENDED SOURCE</text>
+<text x="1105.00" y="495" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="23" font-weight="600">APAV victim testimonies</text>
+<polyline points="1300,534 1300,552" fill="none" stroke="#B97814" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<polygon points="1300.00,552.00 1295.00,541.00 1305.00,541.00" fill="#B97814"/>
+<rect x="1088" y="556" width="424" height="102" rx="12" fill="#FBF3E4" stroke="#FBF3E4" stroke-width="1.5"/>
+<text x="1105.00" y="588" fill="#B97814" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="600">PRESENT ARTIFACT</text>
+<text x="1105.00" y="621" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="23" font-weight="600">clean_data.ipynb: empty cell</text>
+<polyline points="1300,660 1300,678" fill="none" stroke="#B97814" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<polygon points="1300.00,678.00 1295.00,667.00 1305.00,667.00" fill="#B97814"/>
+<rect x="1088" y="682" width="424" height="102" rx="12" fill="#FBF3E4" stroke="#FBF3E4" stroke-width="1.5"/>
+<text x="1105.00" y="714" fill="#B97814" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="600">CURRENT STATE</text>
+<text x="1105.00" y="747" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="23" font-weight="600">No implemented text pipeline</text>
+<text x="1088.00" y="854" fill="#B97814" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="600">Unfinished research track</text>
+<rect x="65" y="932" width="1470" height="90" rx="16" fill="#EDF1F5" stroke="#EDF1F5" stroke-width="1.5"/>
+<text x="95.00" y="985" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="28" font-weight="600">Parallel tracks; no cross-modal fusion stage is implemented.</text>
+</svg>

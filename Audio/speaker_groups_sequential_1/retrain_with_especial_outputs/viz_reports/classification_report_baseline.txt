@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+  nao_vitima       0.87      0.85      0.86        89
+      vitima       0.82      0.84      0.83        69
+
+    accuracy                           0.85       158
+   macro avg       0.85      0.85      0.85       158
+weighted avg       0.85      0.85      0.85       158

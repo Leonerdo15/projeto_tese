@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" role="img" aria-labelledby="title description">
+<title id="title">Questionnaire processing</title>
+<desc id="description">Survey CSVs are cleaned and recoded into alternate nine-column normalized and twenty-six-column unnormalized tables. Separate clustering and exploratory classifier-comparison notebooks export tables and figures. Cluster labels are generated targets, not independently validated diagnoses.</desc>
+<rect width="1600" height="1080" fill="#F6F8F8"/>
+<rect x="65" y="55" width="9" height="52" rx="4" fill="#007E87" stroke="#007E87" stroke-width="1.5"/>
+<text x="95.00" y="103" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="46" font-weight="600">Questionnaire processing</text>
+<text x="65.00" y="151" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="400">Questionares/ notebooks prepare survey features and compare exploratory analysis methods.</text>
+<polyline points="65,187 1535,187" fill="none" stroke="#DCE5E8" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="65" y="235" width="355" height="220" rx="18" fill="#FFFFFF" stroke="#DCE5E8" stroke-width="1.5"/>
+<rect x="87" y="257" width="42" height="5" rx="2" fill="#007E87" stroke="#007E87" stroke-width="1.5"/>
+<circle cx="391" cy="264" r="17" fill="#007E87"/>
+<text x="387.00" y="271" fill="#FFFFFF" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="600">1</text>
+<text x="88.00" y="312" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="28" font-weight="600">Questionnaire CSVs</text>
+<text x="88.00" y="361" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="400">Source survey datasets</text>
+<text x="88.00" y="395" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="400">Dataset-specific schemas</text>
+<rect x="470" y="235" width="415" height="220" rx="18" fill="#FFFFFF" stroke="#DCE5E8" stroke-width="1.5"/>
+<rect x="492" y="257" width="42" height="5" rx="2" fill="#007E87" stroke="#007E87" stroke-width="1.5"/>
+<circle cx="856" cy="264" r="17" fill="#007E87"/>
+<text x="850.50" y="271" fill="#FFFFFF" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="600">2</text>
+<text x="493.00" y="312" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="28" font-weight="600">Clean &amp; recode</text>
+<text x="493.00" y="361" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="400">Dataset-specific cleaning</text>
+<text x="493.00" y="395" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="400">Feature recoding</text>
+<text x="493.00" y="429" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="400">Prepare analysis tables</text>
+<polyline points="420,345 470,345" fill="none" stroke="#007E87" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="470.00,345.00 459.00,350.00 459.00,340.00" fill="#007E87"/>
+<polyline points="885,345 935,345" fill="none" stroke="#007E87" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="935.00,345.00 924.00,350.00 924.00,340.00" fill="#007E87"/>
+<rect x="935" y="235" width="600" height="220" rx="18" fill="#FFFFFF" stroke="#DCE5E8" stroke-width="1.5"/>
+<rect x="958" y="258" width="42" height="5" rx="2" fill="#007E87" stroke="#007E87" stroke-width="1.5"/>
+<circle cx="1506" cy="264" r="17" fill="#007E87"/>
+<text x="1500.50" y="271" fill="#FFFFFF" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="600">3</text>
+<text x="958.00" y="313" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="28" font-weight="600">Two processed table variants</text>
+<rect x="958" y="345" width="264" height="85" rx="10" fill="#ECF6F5" stroke="#ECF6F5" stroke-width="1.5"/>
+<text x="972.00" y="378" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="600">clean_data</text>
+<text x="972.00" y="411" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="400">9 columns · normalized</text>
+<rect x="1243" y="345" width="269" height="85" rx="10" fill="#EDF1F5" stroke="#EDF1F5" stroke-width="1.5"/>
+<text x="1257.00" y="377" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="21" font-weight="600">non_normalized_data</text>
+<text x="1257.00" y="410" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="19" font-weight="400">26 columns · unnormalized</text>
+<polyline points="1235,455 1235,499 415,499" fill="none" stroke="#007E87" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="415,499 415,555" fill="none" stroke="#007E87" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="415.00,555.00 410.00,544.00 420.00,544.00" fill="#007E87"/>
+<polyline points="1185,499 1185,555" fill="none" stroke="#007E87" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1185.00,555.00 1180.00,544.00 1190.00,544.00" fill="#007E87"/>
+<rect x="65" y="555" width="700" height="210" rx="18" fill="#FFFFFF" stroke="#DCE5E8" stroke-width="1.5"/>
+<rect x="87" y="577" width="42" height="5" rx="2" fill="#007E87" stroke="#007E87" stroke-width="1.5"/>
+<circle cx="736" cy="584" r="17" fill="#007E87"/>
+<text x="730.00" y="591" fill="#FFFFFF" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="600">4</text>
+<text x="88.00" y="632" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="28" font-weight="600">Clustering experiments</text>
+<text x="88.00" y="681" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="400">K-means · DBSCAN · Hierarchical</text>
+<text x="88.00" y="715" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="400">Separate selected/full-data notebook variants</text>
+<rect x="835" y="555" width="700" height="210" rx="18" fill="#FFFFFF" stroke="#DCE5E8" stroke-width="1.5"/>
+<rect x="857" y="577" width="42" height="5" rx="2" fill="#17334A" stroke="#17334A" stroke-width="1.5"/>
+<circle cx="1506" cy="584" r="17" fill="#17334A"/>
+<text x="1500.50" y="591" fill="#FFFFFF" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="600">5</text>
+<text x="858.00" y="632" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="28" font-weight="600">Classifier comparison</text>
+<text x="858.00" y="681" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="400">Predict generated Cluster labels</text>
+<text x="858.00" y="715" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="400">Compare classification approaches</text>
+<polyline points="765,660 835,660" fill="none" stroke="#007E87" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="835.00,660.00 824.00,665.00 824.00,655.00" fill="#007E87"/>
+<polyline points="415,765 415,811 1185,811 1185,765" fill="none" stroke="#007E87" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="800,811 800,852" fill="none" stroke="#007E87" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="800.00,852.00 795.00,841.00 805.00,841.00" fill="#007E87"/>
+<rect x="65" y="852" width="1470" height="125" rx="16" fill="#ECF6F5" stroke="#ECF6F5" stroke-width="1.5"/>
+<text x="94.00" y="903" fill="#17334A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="28" font-weight="600">Analysis artifacts</text>
+<text x="94.00" y="945" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="400">Processed / cluster tables · metric summaries · comparison CSVs · plots</text>
+<text x="65.00" y="1039" fill="#536C7A" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="400">Cluster labels do not establish an independently validated diagnosis.</text>
+</svg>

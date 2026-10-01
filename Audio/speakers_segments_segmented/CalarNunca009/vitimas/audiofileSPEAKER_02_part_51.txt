@@ -1,0 +1,1 @@
+ Isto é uma forma de ser persistente.

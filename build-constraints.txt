@@ -1,0 +1,3 @@
+# The retained Whisper release imports pkg_resources during its source build.
+# Keep that legacy build isolated from setuptools versions that remove the module.
+setuptools<81

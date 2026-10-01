@@ -1,0 +1,18 @@
+# Direct questionnaire/notebook dependencies observed in the local Python 3.12 environment.
+# This is a reconstruction aid, not a validated transitive lockfile.
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.3
+scikit-learn==1.6.1
+imbalanced-learn==0.14.0
+umap-learn==0.5.7
+matplotlib==3.10.0
+seaborn==0.13.2
+fonttools==4.56.0
+tqdm==4.67.1
+jupyterlab==4.3.5
+ipykernel==6.29.5
+
+# Readers/rendering used by ancillary root notebooks.
+openpyxl==3.1.5
+Pillow==11.1.0

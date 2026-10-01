@@ -1,0 +1,26 @@
+# Research audio remains in the local working copy.
+*.[wW][aA][vV]
+*.[mM][pP]3
+/Audio/data/tmpdir_sepformer/
+
+# Local Python environments and editor state.
+/.venv/
+/venv/
+/env/
+/.idea/
+/.vscode/
+
+# Python, Jupyter, and operating-system caches.
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+
+# Credentials must stay outside version control.
+.env
+.env.*
+!.env.example
