@@ -190,7 +190,6 @@ The text branch in the overview diagram represents the intended research section
 - **Versioned:** Python/notebook sources, existing survey/processed datasets, transcript TXT files, RTTM annotations, small results and charts, documentation, and diagrams. Saved notebook outputs are retained.
 - **Kept locally:** MP3/WAV recordings and their derived audio segments, the downloaded SepFormer checkpoint cache, Python environments, and editor/cache state. `.gitignore` enforces this policy. Existing local files remain in place.
 - **Not supplied by a new clone:** excluded recordings/checkpoints, external model downloads, and any private data held outside the repository. Recreate the expected paths and obtain appropriate data access before rerunning dependent cells.
-- **Historical artifacts:** `Questionares.rar` is a retained questionnaire archive, not the canonical source for current notebook execution. Existing TXT placeholders and historical processed exports may be empty or stale.
 
 The recovered local audio collection was approximately 31 GB. Keeping it local avoids an oversized Git history and paid large-file storage. Older Git commits can still contain recordings that were tracked previously; this policy applies to the current branch snapshot and future additions.
 
