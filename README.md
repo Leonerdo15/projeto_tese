@@ -194,15 +194,4 @@ The text branch in the overview diagram represents the intended research section
 
 The recovered local audio collection was approximately 31 GB. Keeping it local avoids an oversized Git history and paid large-file storage. Older Git commits can still contain recordings that were tracked previously; this policy applies to the current branch snapshot and future additions.
 
-## Limitations and reproducibility
-
-The original research calculations and recorded outputs are preserved. Documentation does not certify the saved metrics or claim that every notebook runs top to bottom.
-
-- There is no automated test suite, orchestration layer, implemented fusion stage, or exported reusable preprocessing/model pipeline.
-- Some projections and clustering metrics include the generated `Cluster` column as a feature. Classifiers use derived cluster labels rather than independently established outcome labels.
-- The hierarchical notebook references a missing `utils` module and a `correlations` variable whose initialization is commented out.
-- The feature-combination notebook has candidate/index alignment issues that can mismatch data, parameters, and labels.
-- Several parameter choices and a final comparison table are hardcoded. Stored results may not correspond to the current source or inputs.
-- Small clusters, positional survey-column selection, hardcoded paths, notebook state, unavailable local audio, and GPU/model-access requirements can prevent clean reruns.
-
 Read [the detailed research notes](docs/research-notes.md) before interpreting figures or modifying experiments. Resolve these limitations and validate data partitions and target definitions before using results in dissertation claims.
