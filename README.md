@@ -206,21 +206,3 @@ The original research calculations and recorded outputs are preserved. Documenta
 - Small clusters, positional survey-column selection, hardcoded paths, notebook state, unavailable local audio, and GPU/model-access requirements can prevent clean reruns.
 
 Read [the detailed research notes](docs/research-notes.md) before interpreting figures or modifying experiments. Resolve these limitations and validate data partitions and target definitions before using results in dissertation claims.
-
-## Privacy, credentials, and reuse
-
-Raw survey headers include direct identifiers and sensitive responses. Saved notebook outputs can also contain individual records. Keep the repository private and restrict access according to the participants' consent and the project's research permissions. No claim of anonymization or permission for public redistribution is made here.
-
-Hugging Face access is configured through `HF_TOKEN`. Credentials previously embedded in notebook sources were removed from the current version; older commits may still contain them. Revoke/rotate previously embedded tokens and review history before any public release.
-
-No project license or verified blanket redistribution permission was found. Dataset, recording, pretrained-model, and source-code rights must be checked separately before reuse. Refer to the original model cards and data permissions rather than assuming a common license.
-
-Diagrams are provided as PNGs for README rendering and editable SVGs in [`docs/diagrams`](docs/diagrams/). Their deterministic generator can recreate the figures without processing questionnaire or audio data.
-
-To regenerate them from the repository root with Pillow installed:
-
-```powershell
-python docs/diagrams/generate_diagrams.py
-```
-
-Edit the generator when changing figure content; regeneration overwrites its PNG/SVG outputs. It uses Segoe UI on Windows or DejaVu Sans on Linux.
